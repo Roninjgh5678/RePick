@@ -1,0 +1,9 @@
+{ "string": [
+  { "name": "advanced_settings_title", "value": "高级设置" },
+  { "name": "debug_entry_accessibility", "value": "打开高级设置" },
+  { "name": "debug_runtime_title", "value": "运行信息" },
+  { "name": "debug_build_mode", "value": "构建模式" },
+  { "name": "debug_build_target", "value": "构建目标" },
+  { "name": "debug_tools_title", "value": "开发工具" },
+  { "name": "debug_tools_description", "value": "本页面仅在 Debug 构建中可用，后续调试工具统一添加到这里。" }
+] }

@@ -1,0 +1,5 @@
+{ "string": [
+  { "name": "home_tagline", "value": "记住用过的，选好下一次。" },
+  { "name": "home_empty_title", "value": "让下一次选择有据可依" },
+  { "name": "home_empty_description", "value": "把购买记录和自己的使用体验放在一起，随时回看。" }
+] }

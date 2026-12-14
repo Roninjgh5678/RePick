@@ -5,6 +5,15 @@
   "main": "",
   "author": "",
   "license": "",
-  "dependencies": {}
+  "dependencies": {
+    "@repick/common_ui": "file:../common/common_ui",
+    "@repick/common_router": "file:../common/common_router",
+    "@repick/biz_home": "file:../business_modules/biz_home",
+    "@repick/biz_capture_impl": "file:../business_modules/biz_capture/biz_capture_impl",
+    "@repick/biz_recognition_impl": "file:../business_modules/biz_recognition/biz_recognition_impl",
+    "@repick/biz_purchase_impl": "file:../business_modules/biz_purchase/biz_purchase_impl",
+    "@repick/biz_backup_impl": "file:../business_modules/biz_backup/biz_backup_impl",
+    "@repick/biz_settings": "file:../business_modules/biz_settings",
+    "@repick/biz_debug": "file:../local_test/biz_debug"
+  }
 }
-

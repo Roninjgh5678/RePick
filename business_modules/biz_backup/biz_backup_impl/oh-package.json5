@@ -1,0 +1,6 @@
+{ "name": "@repick/biz_backup_impl", "version": "1.0.0", "main": "Index.ets",
+  "dependencies": {
+    "@repick/biz_backup_api": "file:../biz_backup_api",
+    "@repick/biz_purchase_api": "file:../../biz_purchase/biz_purchase_api",
+    "@repick/basic": "file:../../../basic"
+  } }

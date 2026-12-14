@@ -1,0 +1,5 @@
+{ "string": [
+  { "name": "home_tagline", "value": "Remember what you tried. Choose well next time." },
+  { "name": "home_empty_title", "value": "Your next choice starts here" },
+  { "name": "home_empty_description", "value": "Keep purchase details and your own product experiences together." }
+] }

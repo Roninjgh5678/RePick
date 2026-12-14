@@ -1,0 +1,2 @@
+{ "name": "@repick/biz_debug", "version": "1.0.0", "main": "Index.ets",
+  "dependencies": { "@repick/common_ui": "file:../../common/common_ui" } }

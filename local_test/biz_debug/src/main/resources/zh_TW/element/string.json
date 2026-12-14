@@ -1,0 +1,9 @@
+{ "string": [
+  { "name": "advanced_settings_title", "value": "進階設定" },
+  { "name": "debug_entry_accessibility", "value": "開啟進階設定" },
+  { "name": "debug_runtime_title", "value": "執行資訊" },
+  { "name": "debug_build_mode", "value": "建置模式" },
+  { "name": "debug_build_target", "value": "建置目標" },
+  { "name": "debug_tools_title", "value": "開發工具" },
+  { "name": "debug_tools_description", "value": "本頁面僅在 Debug 建置中可用，後續除錯工具統一加入這裡。" }
+] }

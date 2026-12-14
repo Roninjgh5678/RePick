@@ -1,0 +1,18 @@
+{
+  "routerMap": [
+    {
+      "name": "debug/advanced-settings",
+      "pageSourceFile": "src/main/ets/pages/AdvancedSettingsPage.ets",
+      "buildFunction": "buildAdvancedSettingsPage",
+      "data": {
+        "description": "Debug-only advanced settings"
+      }
+    },
+    {
+      "name": "debug/luna-tab",
+      "pageSourceFile": "src/main/ets/pages/LunaTabPlayground.ets",
+      "buildFunction": "buildLunaTabPlayground",
+      "data": { "description": "LunaTab debug playground" }
+    }
+  ]
+}

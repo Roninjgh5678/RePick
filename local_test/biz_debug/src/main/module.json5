@@ -1,0 +1,2 @@
+{ "module": { "name": "biz_debug", "type": "har", "deviceTypes": ["phone", "tablet", "2in1"],
+  "routerMap": "$profile:route_map" } }

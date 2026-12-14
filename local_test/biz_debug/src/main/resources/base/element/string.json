@@ -1,0 +1,9 @@
+{ "string": [
+  { "name": "advanced_settings_title", "value": "Advanced settings" },
+  { "name": "debug_entry_accessibility", "value": "Open advanced settings" },
+  { "name": "debug_runtime_title", "value": "Runtime information" },
+  { "name": "debug_build_mode", "value": "Build mode" },
+  { "name": "debug_build_target", "value": "Build target" },
+  { "name": "debug_tools_title", "value": "Developer tools" },
+  { "name": "debug_tools_description", "value": "This page is available in debug builds. Future tools can be added here." }
+] }

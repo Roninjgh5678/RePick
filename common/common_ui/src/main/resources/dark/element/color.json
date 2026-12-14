@@ -1,0 +1,9 @@
+{
+  "color": [
+    { "name": "page_background", "value": "#121619" },
+    { "name": "card_background", "value": "#20272C" },
+    { "name": "text_primary", "value": "#EDF2F4" },
+    { "name": "text_secondary", "value": "#A2AFB7" },
+    { "name": "brand", "value": "#84D8BE" }
+  ]
+}

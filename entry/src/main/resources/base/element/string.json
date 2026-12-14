@@ -1,16 +1,4 @@
-{
-  "string": [
-    {
-      "name": "module_desc",
-      "value": "module description"
-    },
-    {
-      "name": "EntryAbility_desc",
-      "value": "description"
-    },
-    {
-      "name": "EntryAbility_label",
-      "value": "label"
-    }
-  ]
-}
+{ "string": [
+  { "name": "module_desc", "value": "Purchase records and personal product reviews" },
+  { "name": "EntryAbility_desc", "value": "RePick home" }
+] }

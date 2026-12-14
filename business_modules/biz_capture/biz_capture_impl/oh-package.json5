@@ -1,0 +1,2 @@
+{ "name": "@repick/biz_capture_impl", "version": "1.0.0", "main": "Index.ets",
+  "dependencies": { "@repick/biz_capture_api": "file:../biz_capture_api", "@repick/basic": "file:../../../basic" } }

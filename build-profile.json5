@@ -1,6 +1,20 @@
 {
   "app": {
-    "signingConfigs": [],
+    "signingConfigs": [
+      {
+        "name": "default",
+        "type": "HarmonyOS",
+        "material": {
+          "certpath": "/Users/bytedance/.ohos/config/default_RePick_yOCauhGrCeNzFIYdkEfj2hswSP46YlsYG44dbpmmnWM=.cer",
+          "keyAlias": "debugKey",
+          "keyPassword": "0000001A3F1D2CEC5975AAB5E136F0F3ACCF07FF2ED13D7EAE7CA077273C60057C496A31415AC32B92A3",
+          "profile": "/Users/bytedance/.ohos/config/default_RePick_yOCauhGrCeNzFIYdkEfj2hswSP46YlsYG44dbpmmnWM=.p7b",
+          "signAlg": "SHA256withECDSA",
+          "storeFile": "/Users/bytedance/.ohos/config/default_RePick_yOCauhGrCeNzFIYdkEfj2hswSP46YlsYG44dbpmmnWM=.p12",
+          "storePassword": "0000001A0A90279325670CB20B26AAA90CD76FF91C70C686D58306046F5EE41D11612D3CA3FA7C182345"
+        }
+      }
+    ],
     "products": [
       {
         "name": "default",
@@ -26,6 +40,21 @@
     ]
   },
   "modules": [
+    { "name": "basic", "srcPath": "./basic" },
+    { "name": "common_ui", "srcPath": "./common/common_ui" },
+    { "name": "common_router", "srcPath": "./common/common_router" },
+    { "name": "common_storage", "srcPath": "./common/common_storage" },
+    { "name": "biz_home", "srcPath": "./business_modules/biz_home" },
+    { "name": "biz_capture_api", "srcPath": "./business_modules/biz_capture/biz_capture_api" },
+    { "name": "biz_capture_impl", "srcPath": "./business_modules/biz_capture/biz_capture_impl" },
+    { "name": "biz_recognition_api", "srcPath": "./business_modules/biz_recognition/biz_recognition_api" },
+    { "name": "biz_recognition_impl", "srcPath": "./business_modules/biz_recognition/biz_recognition_impl" },
+    { "name": "biz_purchase_api", "srcPath": "./business_modules/biz_purchase/biz_purchase_api" },
+    { "name": "biz_purchase_impl", "srcPath": "./business_modules/biz_purchase/biz_purchase_impl" },
+    { "name": "biz_backup_api", "srcPath": "./business_modules/biz_backup/biz_backup_api" },
+    { "name": "biz_backup_impl", "srcPath": "./business_modules/biz_backup/biz_backup_impl" },
+    { "name": "biz_settings", "srcPath": "./business_modules/biz_settings" },
+    { "name": "biz_debug", "srcPath": "./local_test/biz_debug" },
     {
       "name": "entry",
       "srcPath": "./entry",

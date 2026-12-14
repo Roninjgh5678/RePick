@@ -1,0 +1,1 @@
+{ "module": { "name": "basic", "type": "har", "deviceTypes": ["phone", "tablet", "2in1"] } }

@@ -1,0 +1,6 @@
+{ "name": "@repick/biz_settings", "version": "1.0.0", "main": "Index.ets",
+  "dependencies": {
+    "@repick/biz_backup_api": "file:../biz_backup/biz_backup_api",
+    "@repick/common_ui": "file:../../common/common_ui",
+    "@repick/common_router": "file:../../common/common_router"
+  } }

@@ -1,0 +1,8 @@
+{ "name": "@repick/biz_purchase_impl", "version": "1.0.0", "main": "Index.ets",
+  "dependencies": {
+    "@repick/biz_purchase_api": "file:../biz_purchase_api",
+    "@repick/biz_recognition_api": "file:../../biz_recognition/biz_recognition_api",
+    "@repick/common_ui": "file:../../../common/common_ui",
+    "@repick/common_router": "file:../../../common/common_router",
+    "@repick/common_storage": "file:../../../common/common_storage"
+  } }
